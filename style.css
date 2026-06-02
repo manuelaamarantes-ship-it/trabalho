@@ -1,0 +1,105 @@
+/* Reseta as margens padrão do navegador */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #e3350d; /* Vermelho característico da franquia */
+    margin-bottom: 1.5rem;
+}
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 1rem;
+}
+
+input:focus {
+    border-color: #3b4cca;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #3b4cca; /* Azul Pokémon */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #263691;
+}
+
+.card {
+    background-color: #fafafa;
+    border: 3px solid #ffcb05; /* Amarelo Pokémon */
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    object-fit: contain;
+}
+
+h2 {
+    text-transform: capitalize;
+    color: #333;
+    margin-bottom: 0.8rem;
+}
+
+p {
+    color: #555;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+/* Classes utilitárias */
+.hidden {
+    display: none;
+}
+
+.error {
+    color: #e3350d;
+    margin-top: 1rem;
+    font-weight: bold;
+}
